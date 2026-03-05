@@ -1,0 +1,5 @@
+/* Global app overrides - removed Vite defaults */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
